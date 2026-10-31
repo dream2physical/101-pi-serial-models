@@ -1,0 +1,3 @@
+[submodule "repos/lerobot-main"]
+	path = repos/lerobot-main
+	url = https://github.com/huggingface/lerobot.git

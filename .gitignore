@@ -1,0 +1,24 @@
+# 训练 venv 与数据/输出
+.venv312/
+data/
+outputs/
+logs/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# torch 编译缓存
+torchinductor_creator/
+
+# wandb 本地 run 记录
+wandb/
+
+# 本地临时/凭据文件
+tmp*.json
+
+# 模型权重目录：只保留 README 索引，软链不入库
+models/*
+!models/README.md
+
+# repos/lerobot-main 为 git submodule，其内部产物由其自身仓库管理
